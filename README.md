@@ -43,7 +43,7 @@ counters, states = m("one two three")   # five generic counters, ten entries per
 | Constraint monitors (Section 3.3) | `cmsi/monitors.py` |
 | State encoder, modulators, generation (Section 3.4) | `cmsi/inject.py`, `cmsi/statesrc.py` |
 | Supervised fine-tuning and GRPO (Section 3.5) | `cmsi/sft.py`, `cmsi/grpo.py` |
-| Constraint sampling and question splits (Section 4.1) | `cmsi/specgen.py`, `cmsi/manifest.py` |
+| Constraint sampling and loading of the question splits (Section 4.1) | `cmsi/specgen.py`, `cmsi/manifest.py` |
 | Donor model (Section 4.2) | `cmsi/donor.py`, `cmsi/bank.py` |
 | Checkpoint selection (Section 4.3) | `cmsi/devsel.py`, `cmsi/rules.py` |
 | Evaluation and cluster bootstrap (Sections 4.4 and 4.5) | `cmsi/evalrun.py`, `cmsi/confirmrun.py`, `cmsi/final.py` |
@@ -64,7 +64,7 @@ The scripts in `tools/` run as modules from the repository root, for example `py
 
 ## Scope
 
-This repository contains source code only. The run directory holds the configuration, question split file, and teacher responses of our experiments. These files, the trained weights, and the generated responses are not included, so the commands above do not reproduce the paper's tables from a fresh clone. The run scripts also check the GPU platform and file signatures recorded for our runs. Some messages, help texts, and report tables are in Korean.
+This repository contains source code only. The run directory holds the configuration, question split file, and teacher responses of our experiments. These files, the trained weights, and the generated responses are not included. The scripts that aggregate the secondary analyses and build the near-duplicate clusters are not included either. The commands above therefore do not reproduce the paper's tables from a fresh clone. The run scripts also check the GPU platform and file signatures recorded for our runs. Some messages, help texts, and report tables are in Korean.
 
 ## License
 
