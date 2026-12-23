@@ -1,0 +1,282 @@
+{
+ "target": "cmsi.prompt:render_prompt,render_mathif_raw",
+ "cases": [
+  {
+   "name": "self_k2",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [
+    "keywords:existence",
+    "length_constraint_checkers:number_words"
+   ],
+   "kwargs": [
+    {
+     "keywords": [
+      "because",
+      "problem"
+     ]
+    },
+    {
+     "num_words": 200,
+     "relation": "less than"
+    }
+   ],
+   "protocol": "self"
+  },
+  {
+   "name": "self_cap",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [
+    "change_case:english_capital",
+    "detectable_format:number_bullet_lists"
+   ],
+   "kwargs": [
+    {},
+    {
+     "num_bullets": 3
+    }
+   ],
+   "protocol": "self"
+  },
+  {
+   "name": "self_k0",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [],
+   "kwargs": [],
+   "protocol": "self"
+  },
+  {
+   "name": "restate_k2",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [
+    "keywords:existence",
+    "length_constraint_checkers:number_words"
+   ],
+   "kwargs": [
+    {
+     "keywords": [
+      "because",
+      "problem"
+     ]
+    },
+    {
+     "num_words": 200,
+     "relation": "less than"
+    }
+   ],
+   "protocol": "restate"
+  },
+  {
+   "name": "restate_cap",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [
+    "change_case:english_capital",
+    "keywords:existence"
+   ],
+   "kwargs": [
+    {},
+    {
+     "keywords": [
+      "because",
+      "problem"
+     ]
+    }
+   ],
+   "protocol": "restate"
+  },
+  {
+   "name": "self_trailing_space",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [
+    "startend:quotation",
+    "language:response_language"
+   ],
+   "kwargs": [
+    {},
+    {
+     "language": "th"
+    }
+   ],
+   "protocol": "self"
+  },
+  {
+   "name": "self_passthrough",
+   "fn": "render_prompt",
+   "question": "  Ana’s café sold 3 items.\r\nHow many?\n ",
+   "ids": [
+    "keywords:existence"
+   ],
+   "kwargs": [
+    {
+     "keywords": [
+      "because",
+      "problem"
+     ]
+    }
+   ],
+   "protocol": "self"
+  },
+  {
+   "name": "self_all15",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [
+    "keywords:existence",
+    "keywords:frequency",
+    "keywords:forbidden_words",
+    "language:response_language",
+    "length_constraint_checkers:number_words",
+    "detectable_format:number_bullet_lists",
+    "detectable_format:number_highlighted_sections",
+    "detectable_format:multiple_sections",
+    "combination:repeat_prompt",
+    "startend:end_checker",
+    "startend:quotation",
+    "change_case:capital_word_frequency",
+    "change_case:english_capital",
+    "change_case:english_lowercase",
+    "punctuation:no_comma"
+   ],
+   "kwargs": [
+    {
+     "keywords": [
+      "because",
+      "problem"
+     ]
+    },
+    {
+     "keyword": "because",
+     "frequency": 3,
+     "relation": "less than"
+    },
+    {
+     "forbidden_words": [
+      "maximum",
+      "win"
+     ]
+    },
+    {
+     "language": "th"
+    },
+    {
+     "num_words": 200,
+     "relation": "less than"
+    },
+    {
+     "num_bullets": 3
+    },
+    {
+     "num_highlights": 2
+    },
+    {
+     "section_spliter": "SECTION",
+     "num_sections": 4
+    },
+    {
+     "prompt_to_repeat": "What is 2 + 3?"
+    },
+    {
+     "end_phrase": "Is there anything else I can help with?"
+    },
+    {},
+    {
+     "capital_frequency": 2,
+     "capital_relation": "less than"
+    },
+    {},
+    {},
+    {}
+   ],
+   "protocol": "self"
+  },
+  {
+   "name": "restate_all15",
+   "fn": "render_prompt",
+   "question": "What is 2 + 3?",
+   "ids": [
+    "keywords:existence",
+    "keywords:frequency",
+    "keywords:forbidden_words",
+    "language:response_language",
+    "length_constraint_checkers:number_words",
+    "detectable_format:number_bullet_lists",
+    "detectable_format:number_highlighted_sections",
+    "detectable_format:multiple_sections",
+    "combination:repeat_prompt",
+    "startend:end_checker",
+    "startend:quotation",
+    "change_case:capital_word_frequency",
+    "change_case:english_capital",
+    "change_case:english_lowercase",
+    "punctuation:no_comma"
+   ],
+   "kwargs": [
+    {
+     "keywords": [
+      "because",
+      "problem"
+     ]
+    },
+    {
+     "keyword": "because",
+     "frequency": 3,
+     "relation": "less than"
+    },
+    {
+     "forbidden_words": [
+      "maximum",
+      "win"
+     ]
+    },
+    {
+     "language": "th"
+    },
+    {
+     "num_words": 200,
+     "relation": "less than"
+    },
+    {
+     "num_bullets": 3
+    },
+    {
+     "num_highlights": 2
+    },
+    {
+     "section_spliter": "SECTION",
+     "num_sections": 4
+    },
+    {
+     "prompt_to_repeat": "What is 2 + 3?"
+    },
+    {
+     "end_phrase": "Is there anything else I can help with?"
+    },
+    {},
+    {
+     "capital_frequency": 2,
+     "capital_relation": "less than"
+    },
+    {},
+    {},
+    {}
+   ],
+   "protocol": "restate"
+  },
+  {
+   "name": "raw_item",
+   "fn": "render_mathif_raw",
+   "item": {
+    "question": "What is 2 + 3? Let's think step by step and output the final answer after \"####\".",
+    "constraint_desc": [
+     "Include keywords \"['because', 'problem']\" in the response.",
+     "Answer with less than 200 words."
+    ]
+   }
+  }
+ ]
+}

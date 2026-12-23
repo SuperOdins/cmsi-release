@@ -1,0 +1,82 @@
+{
+ "target": "cmsi.sampling:sample_next",
+ "device": "cpu",
+ "logits": {
+  "seed": 0,
+  "shape": [
+   8,
+   1000
+  ]
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  20261201,
+  20261208,
+  2147483648,
+  4611686018427387904,
+  9223372036854775806
+ ],
+ "steps": 8,
+ "cases": [
+  {
+   "name": "spec",
+   "dtype": "float32",
+   "gens": "row",
+   "temperature": 0.7,
+   "top_k": 20,
+   "top_p": 0.8
+  },
+  {
+   "name": "plain",
+   "dtype": "float32",
+   "gens": "row",
+   "temperature": 1.0,
+   "top_k": 0,
+   "top_p": 1.0
+  },
+  {
+   "name": "top_p_only",
+   "dtype": "float32",
+   "gens": "row",
+   "temperature": 1.3,
+   "top_k": 0,
+   "top_p": 0.9
+  },
+  {
+   "name": "greedy",
+   "dtype": "float32",
+   "gens": "row",
+   "temperature": 0.0,
+   "top_k": 20,
+   "top_p": 0.8
+  },
+  {
+   "name": "spec_bf16",
+   "dtype": "bfloat16",
+   "gens": "row",
+   "temperature": 0.7,
+   "top_k": 20,
+   "top_p": 0.8
+  },
+  {
+   "name": "rollout_global",
+   "dtype": "float32",
+   "gens": "global",
+   "global_seed": 3,
+   "temperature": 1.0,
+   "top_k": 0,
+   "top_p": 1.0
+  },
+  {
+   "name": "spec_global",
+   "dtype": "float32",
+   "gens": "global",
+   "global_seed": 4,
+   "temperature": 0.7,
+   "top_k": 20,
+   "top_p": 0.8
+  }
+ ]
+}

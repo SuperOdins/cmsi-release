@@ -1,0 +1,18 @@
+# Pinned versions were used for training and evaluation (Python 3.13)
+torch==2.13.0
+transformers==5.23.0
+tokenizers==0.23.3
+peft==0.21.3
+nltk==3.9.1
+langdetect==1.0.9
+markdown-it-py==3.0.0
+nvidia-ml-py==13.615.71
+huggingface_hub
+immutabledict
+numpy
+packaging
+psutil
+pylatexenc
+scipy
+sympy
+# vllm is needed only for teacher generation (cmsi/teacher_vllm.py)

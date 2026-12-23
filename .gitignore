@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+runs/
+*.safetensors
+*.pt
+# Downloaded by scripts/fetch_mathif.py
+cmsi/mathif/constraint_*.py
+cmsi/mathif/prime_math/

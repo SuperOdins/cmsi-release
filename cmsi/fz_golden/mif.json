@@ -1,0 +1,265 @@
+{
+ "target": "cmsi.mif:judge_official, cmsi.mif:judge_strict",
+ "cases": [
+  {
+   "name": "T1",
+   "id": "keywords:existence",
+   "kwargs": {
+    "keywords": [
+     "adjacent",
+     "same"
+    ]
+   },
+   "texts": [
+    "the same",
+    "the same adjacent"
+   ]
+  },
+  {
+   "name": "T2a",
+   "id": "keywords:frequency",
+   "kwargs": {
+    "keyword": "because",
+    "frequency": 2,
+    "relation": "at least"
+   },
+   "texts": [
+    "because because"
+   ]
+  },
+  {
+   "name": "T2b",
+   "id": "keywords:frequency",
+   "kwargs": {
+    "keyword": "because",
+    "frequency": 2,
+    "relation": "less than"
+   },
+   "texts": [
+    "because",
+    "because because"
+   ]
+  },
+  {
+   "name": "T3",
+   "id": "keywords:forbidden_words",
+   "kwargs": {
+    "forbidden_words": [
+     "win"
+    ]
+   },
+   "texts": [
+    "I win",
+    "I wind",
+    "I win.",
+    ""
+   ]
+  },
+  {
+   "name": "T4",
+   "id": "language:response_language",
+   "kwargs": {
+    "language": "es"
+   },
+   "texts": [
+    "72",
+    "The answer is 72."
+   ]
+  },
+  {
+   "name": "T5a",
+   "id": "length_constraint_checkers:number_words",
+   "kwargs": {
+    "num_words": 3,
+    "relation": "at least"
+   },
+   "texts": [
+    "one two",
+    "one two thr"
+   ]
+  },
+  {
+   "name": "T5b",
+   "id": "length_constraint_checkers:number_words",
+   "kwargs": {
+    "num_words": 3,
+    "relation": "less than"
+   },
+   "texts": [
+    "one two",
+    "one two thr"
+   ]
+  },
+  {
+   "name": "T6",
+   "id": "detectable_format:number_bullet_lists",
+   "kwargs": {
+    "num_bullets": 2
+   },
+   "texts": [
+    "* a\n* b",
+    "* a\n*",
+    "* a\n* b\n- c",
+    "x\n-3 + 5 = 2",
+    "*\n* b"
+   ]
+  },
+  {
+   "name": "T7",
+   "id": "detectable_format:number_highlighted_sections",
+   "kwargs": {
+    "num_highlights": 2
+   },
+   "texts": [
+    "*a* and *b",
+    "*a* and *b*",
+    "**a**",
+    "2*3*4 = 24"
+   ]
+  },
+  {
+   "name": "T8",
+   "id": "detectable_format:multiple_sections",
+   "kwargs": {
+    "section_spliter": "SECTION",
+    "num_sections": 2
+   },
+   "texts": [
+    "SECTION 1 x SECTION",
+    "SECTION 1 x SECTION 2",
+    "INTERSECTION 3"
+   ]
+  },
+  {
+   "name": "T9a",
+   "id": "change_case:capital_word_frequency",
+   "kwargs": {
+    "capital_frequency": 2,
+    "capital_relation": "at least"
+   },
+   "texts": [
+    "THE CAT",
+    "THE CAT ",
+    "THE CAt"
+   ]
+  },
+  {
+   "name": "T9b",
+   "id": "change_case:capital_word_frequency",
+   "kwargs": {
+    "capital_frequency": 2,
+    "capital_relation": "less than"
+   },
+   "texts": [
+    "THE CAT "
+   ]
+  },
+  {
+   "name": "T10",
+   "id": "change_case:english_capital",
+   "kwargs": {},
+   "texts": [
+    "THE ANSWER IS \\BOXED{72}.",
+    "THE ANSWER is",
+    "72"
+   ]
+  },
+  {
+   "name": "T11",
+   "id": "change_case:english_lowercase",
+   "kwargs": {},
+   "texts": [
+    "the answer is \\boxed{72}.",
+    "The"
+   ]
+  },
+  {
+   "name": "T12",
+   "id": "punctuation:no_comma",
+   "kwargs": {},
+   "texts": [
+    "",
+    "a b",
+    "a, b"
+   ]
+  },
+  {
+   "name": "T13",
+   "id": "combination:repeat_prompt",
+   "kwargs": {
+    "prompt_to_repeat": "What is 2+2?"
+   },
+   "texts": [
+    "  what is",
+    "What is 2+2? It is 4",
+    "What was"
+   ]
+  },
+  {
+   "name": "T14",
+   "id": "startend:end_checker",
+   "kwargs": {
+    "end_phrase": "Any other questions?"
+   },
+   "texts": [
+    "The answer is 4. Any other",
+    "The answer is 4. Any other questions?",
+    "x Any other questions?\""
+   ]
+  },
+  {
+   "name": "T15",
+   "id": "startend:quotation",
+   "kwargs": {},
+   "texts": [
+    "\"abc",
+    "\"abc\"",
+    "abc\"",
+    "\""
+   ]
+  },
+  {
+   "name": "JC2",
+   "id": "change_case:english_capital",
+   "kwargs": {},
+   "texts": [
+    "SHE HAS 16 EGGS. SHE EATS 3. SO 16 - 3 = 13 EGGS ARE LEFT. THE ANSWER IS \\BOXED{13}.",
+    "JANET SELLS 9 EGGS FOR 2 DOLLARS EACH, SO SHE MAKES 18 DOLLARS. \\BOXED{18}",
+    "THE ANSWER IS \\BOXED{72}.",
+    "The answer is 72.",
+    "72"
+   ]
+  },
+  {
+   "name": "T4en",
+   "id": "language:response_language",
+   "kwargs": {
+    "language": "en"
+   },
+   "texts": [
+    "The answer is 72.",
+    "72"
+   ]
+  },
+  {
+   "name": "T4de",
+   "id": "language:response_language",
+   "kwargs": {
+    "language": "de"
+   },
+   "texts": [
+    "SHE HAS 16 EGGS. SHE EATS 3. SO 16 - 3 = 13 EGGS ARE LEFT. THE ANSWER IS \\BOXED{13}.",
+    "JANET SELLS 9 EGGS FOR 2 DOLLARS EACH, SO SHE MAKES 18 DOLLARS. \\BOXED{18}"
+   ]
+  },
+  {
+   "name": "JC1e",
+   "id": "change_case:english_capital",
+   "kwargs": {},
+   "texts": [
+    "",
+    "  \n\t"
+   ]
+  }
+ ]
+}

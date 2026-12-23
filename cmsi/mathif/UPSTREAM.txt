@@ -1,0 +1,9 @@
+# MathIF files fetched by scripts/fetch_mathif.py. sha256 of the LF content of code/<file> at this commit.
+repo https://github.com/TingchenFu/MathIF.git
+commit 0f92ee5c9435f7329e3e508b8c8ec56e890eaa70
+a726b04d4b168ccdb153f21f889995ca0694f4d87244f2692d5a2ac7798ce034  constraint_checker.py
+74968849e76b9e46a379876ac32cbf2d8740e1576da7a6c13674711011a732ac  constraint_registry.py
+79a6e1c6b90b3bf580e9a4e34b972f25d43ad5246b6d192a3da5df5a48fa60d8  constraint_util.py
+7c303baac3c8e2729765eaffde7cc018c8ea825dc458369dfaf9fd95145ba9bb  prime_math/__init__.py
+54656724a7dea29f643ce5207952fb18250e9c8460ad9c29e38201197f408116  prime_math/grader.py
+23849a0b74900e292dfea35fd8763708377defd1a618b15e53ac2c4876a6f109  prime_math/math_normalize.py

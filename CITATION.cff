@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: 'CMSI: source code for "Monitor-State Injection into Every Block of a Small Language Model for Multi-Constraint Compliance"'
+type: software
+version: 1.0.0
+authors:
+  - family-names: Park
+    given-names: "Jong Il"
+    affiliation: "aSSIST University, Seoul, Republic of Korea"
+repository-code: "https://github.com/SuperOdins/cmsi-release"
+license: MIT
+keywords:
+  - small language models
+  - multi-constraint compliance
+  - reinforcement learning
+  - GRPO
+  - feature-wise modulation
+  - constraint monitors
+  - partial-credit reward

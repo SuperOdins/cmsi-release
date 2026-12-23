@@ -1,0 +1,23 @@
+{
+  "title": "CMSI: source code for \"Monitor-State Injection into Every Block of a Small Language Model for Multi-Constraint Compliance\"",
+  "description": "Source code for monitor-state injection. Code monitors compute per-constraint states after each generated token, and zero-initialized modulators scale and shift the hidden states of every transformer block. The repository contains the monitors, state encoder, modulators, supervised fine-tuning, GRPO training, and evaluation code. The MathIF checker, models, and datasets are not redistributed.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Park, Jong Il",
+      "affiliation": "aSSIST University, Seoul, Republic of Korea"
+    }
+  ],
+  "keywords": [
+    "small language models",
+    "multi-constraint compliance",
+    "reinforcement learning",
+    "GRPO",
+    "feature-wise modulation",
+    "constraint monitors",
+    "partial-credit reward"
+  ],
+  "version": "1.0.0"
+}
