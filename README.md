@@ -1,5 +1,7 @@
 # CMSI: Monitor-State Injection for Multi-Constraint Compliance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25557315.svg)](https://doi.org/10.5281/zenodo.25557315)
+
 Source code for the paper "Monitor-State Injection into Every Block of a Small Language Model for Multi-Constraint Compliance".
 
 Code monitors read the response prefix after each generated token and compute a state for every constraint, such as the current word count and whether the constraint is already met. A state encoder combines these states, and zero-initialized modulators scale and shift the hidden states at both RMSNorm layers of every transformer block. The model is Qwen3-0.6B with a LoRA adapter, trained by supervised fine-tuning and then GRPO. The comparison model has the same adapter without monitor states.

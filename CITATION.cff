@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 title: 'CMSI: source code for "Monitor-State Injection into Every Block of a Small Language Model for Multi-Constraint Compliance"'
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25557316
 authors:
   - family-names: Park
     given-names: "Jong Il"
